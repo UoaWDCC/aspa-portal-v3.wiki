@@ -1,6 +1,6 @@
 # Menu
 
-* [Home](home.md)
+* [Home](https://github.com/UoaWDCC/aspa-portal-v3/wiki/Home)
 * [Getting Started](https://github.com/UoaWDCC/aspa-portal-v3/wiki/GettingStarted)
 * [Plan](https://github.com/UoaWDCC/aspa-portal-v3/wiki/Plan)
 * [Architecture](https://github.com/UoaWDCC/aspa-portal-v3/wiki/Architecture)
