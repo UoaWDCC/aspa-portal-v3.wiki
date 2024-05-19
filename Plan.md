@@ -64,7 +64,7 @@ Plan phase is completed.
       - [x] Seed database with test data
 
 >Summary of Phase 2:
-Development Stage 1 is in progress. This phase expects the **entire backend to be implemented** and the **frontend to be mature but not complete**. A majourity of the backend team will be moving to the frontend team to help with the frontend development.
+Development Stage 1 is in progress. This phase expects the **entire backend to be implemented** and the **frontend to be mature but not complete**. A majourity of the backend team will be moving to the frontend team to help with the frontend development at the conclusion of this phase.
 
 1. **Phase 3: Development Stage 2**
 
