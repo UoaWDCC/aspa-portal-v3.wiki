@@ -1,8 +1,8 @@
 # Menu
 
 * [Home](home.md)
-* [Getting Started](getting-started.md)
-* [Architecture](architecture.md)
+* [Getting Started](https://github.com/UoaWDCC/aspa-portal-v3/wiki/GettingStarted)
+* [Architecture](https://github.com/UoaWDCC/aspa-portal-v3/wiki/Architecture)
 * [Technical Documentation]
-    * [Docker](docker.md)
-    * [FrontendLanguageComparison](frontend-language-comparison.md)
+    * [Docker](https://github.com/UoaWDCC/aspa-portal-v3/wiki/Docker)
+    * [FrontendLanguageComparison](https://github.com/UoaWDCC/aspa-portal-v3/wiki/FrontendLanguageComparison)
