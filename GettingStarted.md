@@ -10,63 +10,19 @@ To set up your development environment, you will need to install the following t
 
 Git is a distributed version control system that allows you to track changes in your codebase and collaborate with other developers. You can download Git from the official website: [https://git-scm.com/](https://git-scm.com/).
 
-### Node.js
-
-Node.js is a JavaScript runtime that allows you to run JavaScript code outside of a web browser. You can download Node.js from the official website: [https://nodejs.org/](https://nodejs.org/). However, it is **recommended** to use a version manager like NVM to manage multiple versions of Node.js on your machine.
-
-Windows user can use [NVM for Windows](https://github.com/coreybutler/nvm-windows/releases). Navigate to the releases page and download the latest version of the installer.
-
-![NVM for Windows](images/nvm_download.png)
-
-After downloading the installer, run it and follow the installation instructions. Once installed, open a new terminal window and run the following command to install the latest version of Node.js:
-
-```bash
-nvm install latest
-```
-
-Now you can use the following command to switch to the latest version of Node.js:
-
-```bash
-nvm use latest
-```
-
-This will install the latest version of Node.js on your machine. You can verify the installation by running the following command:
-
-```bash
-node -v
-```
-
-
-### Yarn
-
-Yarn is a package manager for Node.js that allows you to manage dependencies in your project. 
-
-After installing Node.js, you can install Yarn by running the following command:
-
-```bash
-npm install -g yarn
-```
-
-This will install Yarn globally on your machine. You can verify the installation by running the following command:
-
-```bash
-yarn -v
-```
-
 ### Visual Studio Code
 
 Visual Studio Code is a lightweight code editor that provides support for various programming languages and tools. You can download Visual Studio Code from the official website: [https://code.visualstudio.com/](https://code.visualstudio.com/).
 
+#### Required Extensions
 
-## Setting Up Your Frontend Development Environment
+To work on this project, you will need to install the following extensions in Visual Studio Code:
 
-No additional setup is required for frontend development. 
+- **Dev Container**: This extension allows you to open your project in a containerized environment. You can install this extension by searching for "Dev Containers" in the Extensions view (`Ctrl+Shift+X`). The extension should be published by Microsoft.
 
-## Setting Up Your Backend Development Environment
+### Docker Desktop
 
-To set up your backend development environment, you will need to install the following tools:
-
-### WSL 2
+#### Windows
 
 WSL 2 is a compatibility layer for running Linux binary executables natively on Windows. 
 
@@ -83,9 +39,9 @@ wsl --install
 ```bash
 sudo apt update
 ```
-### Docker Desktop
 
-Docker Desktop is a tool that allows you to run Docker containers on your machine. You can download Docker Desktop from the official website: [https://www.docker.com/products/docker-desktop](https://www.docker.com/products/docker-desktop). Ensure that you have **WSL 2 installed** before installing Docker Desktop.
+
+Docker Desktop is a tool that allows you to run Docker containers on your machine. You can download Docker Desktop from the official website: [https://www.docker.com/products/docker-desktop](https://www.docker.com/products/docker-desktop). Ensure that you have **WSL 2 installed** before installing Docker Desktop on windows.
 
 After installing Docker Desktop, you can run the following command to verify the installation:
 
@@ -93,3 +49,31 @@ After installing Docker Desktop, you can run the following command to verify the
 docker --version
 ```
 
+#### Mac with Apple Silicon
+
+First of all, you need to install Rosetta 2. Rosetta 2 is a translation process that enables a Mac with Apple silicon to run apps that contain x86_64 instructions.
+
+To install Rosetta 2, follow the instructions below:
+
+Open Terminal and run the following command:
+```bash
+softwareupdate --install-rosetta
+```
+
+Docker Desktop is a tool that allows you to run Docker containers on your machine. You can download Docker Desktop from the official website: [https://www.docker.com/products/docker-desktop](https://www.docker.com/products/docker-desktop).
+
+After installing Docker Desktop, you can run the following command to verify the installation:
+
+```bash
+docker --version
+```
+
+#### Mac with Intel Processor
+
+There are no additional requirements for Mac with Intel Processor. You can directly install Docker Desktop from the official website: [https://www.docker.com/products/docker-desktop](https://www.docker.com/products/docker-desktop).
+
+After installing Docker Desktop, you can run the following command to verify the installation:
+
+```bash
+docker --version
+```
