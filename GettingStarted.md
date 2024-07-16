@@ -45,6 +45,32 @@ After installing Docker Desktop, you can run the following command to verify the
 docker --version
 ```
 
+Note: When working with dev containers in windows you will need to clone the repository in the WSL 2 environment. You can access the WSL 2 environment by running the following command in PowerShell:
+```bash
+wsl ~
+```
+
+Now you can clone the repository in the WSL 2 environment and open it in Visual Studio Code using the Dev Container extension.
+
+```bash
+git clone https://github.com/UoaWDCC/aspa-portal-v3.git
+```
+
+Move into the cloned repository
+
+```bash
+cd aspa-portal-v3/
+```
+
+Open the repository in Visual Studio Code
+
+```bash
+code .
+```
+
+You will be prompted to reopen the repository in a container. Click on the "Reopen in Container" button to open the repository in a dev environment.
+
+
 #### Mac with Apple Silicon
 
 First of all, you need to install Rosetta 2. Rosetta 2 is a translation process that enables a Mac with Apple silicon to run apps that contain x86_64 instructions.
