@@ -35,10 +35,6 @@ wsl --install
 2. Restart your computer when prompted.
 3. Open the Microsoft Store and search for "Ubuntu". Click on the "Ubuntu" app and install it.
 4. Open the Ubuntu app and follow the instructions to set up your Linux environment.
-5. Once the setup is complete, you can run the following command to update the package list and install the required packages:
-```bash
-sudo apt update
-```
 
 
 Docker Desktop is a tool that allows you to run Docker containers on your machine. You can download Docker Desktop from the official website: [https://www.docker.com/products/docker-desktop](https://www.docker.com/products/docker-desktop). Ensure that you have **WSL 2 installed** before installing Docker Desktop on windows.
